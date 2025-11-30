@@ -43,3 +43,16 @@ Examples
 >>> ax.scatter(observed, simulated, alpha=0.5)
 >>> slope = plot_fit(observed, simulated, ax=ax)
 >>> plt.show()
+
+### `plot_histogram_line(df, column, bins=30, density=False, ax=None, **kwargs)`
+
+Plots a histogram as a step line (with straight tops) for a given DataFrame column.
+
+Parameters:
+- df: Pandas DataFrame
+- column: Column name as a string
+- bins: Number of bins (default=30)
+- density: Whether to normalize to a probability density (default=True)
+- color: Line color (default='blue')
+- ax: Matplotlib Axes object (optional)
+- **kwargs: Additional parameters for matplotlib's step function (e.g., linestyle, linewidth)
