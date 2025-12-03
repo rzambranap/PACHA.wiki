@@ -259,3 +259,26 @@ numpy.ndarray
 Examples
 --------
 >>> levels = calculate_plotting_levels([radar_da, satellite_da])
+
+### `plot_raster_with_map(raster_xr, match_scale=True, discretize=False, var=None, vmax=None, vmin=None, plot_n_tsteps=None, starting_index=0, **kwargs)`
+
+Plot a raster xarray DataArray or Dataset with map features.
+
+Parameters
+----------
+raster_xr : (xr.DataArray | xr.Dataset)
+    Raster data to plot.
+match_scale : bool, optional
+    If True, use the same color scale for all plots. Default is True.
+discretize : bool, optional
+    If True, use discrete color levels. Default is False.
+var : list, optional
+    List of variable names to plot. Default is None (plot all variables).
+vmax : float, optional
+    Maximum value for color scale. Default is None.
+vmin : float, optional
+    Minimum value for color scale. Default is None.
+
+Returns
+-------
+None
