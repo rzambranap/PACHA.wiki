@@ -19,6 +19,7 @@ improved precipitation estimation.
 
 ### pacha.L2_processing
 
+- [[pacha.L2_processing.daily_accumulation|L2_processing-daily_accumulation]]
 - [[pacha.L2_processing.radar|L2_processing-radar]]
 
 ### pacha.L3_processing

@@ -10,6 +10,7 @@
 - [[radar|L1_processing-radar]]
 
 **L2_processing**
+- [[daily_accumulation|L2_processing-daily_accumulation]]
 - [[radar|L2_processing-radar]]
 
 **L3_processing**
