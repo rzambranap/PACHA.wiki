@@ -138,5 +138,8 @@ Examples
 >>> df = get_df_dates_filepaths("/data/imerg")
 >>> daily = load_daily_imerg("2023-01-01", df, field='precipitationCal')
 
-### `load_v7_by_date(sat_v7, date)`
+### `load_v7_by_date(sat_v7, date, field=None)`
+
+
+### `load_v6_by_date(sat_v6, date, field=None)`
 
