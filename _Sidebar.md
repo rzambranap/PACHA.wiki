@@ -30,6 +30,7 @@
 
 **merging**
 - [[quantile_matching|merging-quantile_matching]]
+- [[spp_correction|merging-spp_correction]]
 
 **utils**
 - [[file_utils|utils-file_utils]]

@@ -43,6 +43,7 @@ improved precipitation estimation.
 ### pacha.merging
 
 - [[pacha.merging.quantile_matching|merging-quantile_matching]]
+- [[pacha.merging.spp_correction|merging-spp_correction]]
 
 ### pacha.utils
 
